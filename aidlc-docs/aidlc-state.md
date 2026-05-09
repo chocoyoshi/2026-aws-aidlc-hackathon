@@ -40,7 +40,7 @@
 - **Future Roadmap (書類で言及)**: 予約自動化 / Uber Eats フォールバック / Apple Watch 連携 / 通知 / レシート連携 / **ヘルスアプリ連携（体重トレンドからの自動調整）**
 - **Target Personas**: ① しっかりしようとしているが生活が乱れがちな社会人、② 自炊罪悪感層
 - **Modes**: 修行 / そこそこ / やさしめ
-- **Channel**: iOS / Web アプリ（ハイブリッド：ワンタップでデフォルト提示、必要に応じて追加チャット）
+- **Channel**: iOS アプリ（Swift / SwiftUI）。ハイブリッドUX：ワンタップでデフォルト提示、必要に応じて追加チャット。Web 版は将来拡張
 - **Data Source Strategy**: Bedrock Agents をハブに Google Places API + Web検索を両方ツールとして持つハイブリッド構成
 - **AWS Service Strategy**: Bedrock Agents 中心
 - **Monetization**: B2C フリーミアム + 店舗送客（食べログ的）のハイブリッド
@@ -51,7 +51,9 @@
 |---|---|---|
 | Workspace Detection | ✅ Completed | 2026-05-08T00:25:00Z |
 | Requirements Analysis | ✅ Completed | 2026-05-08T01:50:00Z |
-| User Stories | 🔄 In Progress | - |
-| Workflow Planning | ⏳ Pending | - |
+| User Stories | ✅ Completed | 2026-05-09T01:35:00Z |
+| Workflow Planning | ✅ Completed | 2026-05-09T02:05:00Z |
+| Application Design | 🟡 Awaiting Approval | 2026-05-09T02:30:00Z (draft) |
+| Units Generation | 🟧 Planned EXECUTE | - |
 | Application Design | ⏳ Pending | - |
 | Units Generation | ⏳ Pending | - |

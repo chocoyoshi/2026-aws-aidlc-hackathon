@@ -94,40 +94,40 @@ D) Other (please describe after [Answer]: tag below)
 下記は **承認後に Part 2 で実行する作業** です。各ステップは順次完了マークを付けます。
 
 ### 2.1 Persona 拡張
-- [ ] `aidlc-docs/inception/user-stories/personas.md` を作成
-- [ ] 翼さん（Persona A）の典型的1日 / 主要利用シーン / モチベーション / 「ユルメシ」を選ぶ理由を追加
-- [ ] ミナさん（Persona B）の典型的1日 / 主要利用シーン / モチベーション / 「ユルメシ」を選ぶ理由を追加
-- [ ] (Q6 で B または C 選択時) 追加ペルソナの定義
-- [ ] ペルソナ-ストーリーマップの最終整合性チェック
+- [x] `aidlc-docs/inception/user-stories/personas.md` を作成
+- [x] 翼さん（Persona A）の典型的1日 / 主要利用シーン / モチベーション / 「ユルメシ」を選ぶ理由を追加
+- [x] ミナさん（Persona B）の典型的1日 / 主要利用シーン / モチベーション / 「ユルメシ」を選ぶ理由を追加
+- [x] (Q6 で B または C 選択時) 追加ペルソナの定義 — N/A（Q6=A により対象外）
+- [x] ペルソナ-ストーリーマップの最終整合性チェック
 
 ### 2.2 Story Inventory
-- [ ] 要件文書 §4 の FR-01〜FR-19 をユーザー視点のストーリーに変換
-- [ ] (Q5 で B 選択時) §4.7 の将来拡張 FR-F1〜FR-F6 のスタブストーリーを生成
-- [ ] INVEST 基準（Independent / Negotiable / Valuable / Estimable / Small / Testable）を各ストーリーで自己チェック
+- [x] 要件文書 §4 の FR-01〜FR-19 をユーザー視点のストーリーに変換
+- [x] (Q5 で B 選択時) §4.7 の将来拡張 FR-F1〜FR-F6 のスタブストーリーを生成 — N/A（Q5=A により対象外）
+- [x] INVEST 基準（Independent / Negotiable / Valuable / Estimable / Small / Testable）を各ストーリーで自己チェック
 
 ### 2.3 Acceptance Criteria
-- [ ] 各ストーリーに Q4 で選択した形式で Acceptance Criteria を付与
-- [ ] Safety 要件（FR-04 アレルギー除外、NFR-06）を含むストーリーには **明示的に「失敗ケース」**も記述
-- [ ] 数値要件（NFR-01a 1秒以内、NFR-01b 8秒以内、NFR-02 5秒以内）が関わるストーリーは数値を Acceptance Criteria に反映
+- [x] 各ストーリーに Q4 で選択した形式で Acceptance Criteria を付与
+- [x] Safety 要件（FR-04 アレルギー除外、NFR-06）を含むストーリーには **明示的に「失敗ケース」**も記述（US-07 AC-4）
+- [x] 数値要件（NFR-01a 1秒以内、NFR-01b 8秒以内、NFR-02 5秒以内）が関わるストーリーは数値を Acceptance Criteria に反映（US-02, US-03, US-12）
 
 ### 2.4 Story Mapping
-- [ ] `stories.md` の章構成を Q3 で選択した方針で構築
-- [ ] 各ストーリーに **Story ID（US-XX 形式）** を採番
-- [ ] 各ストーリーに **対応する FR / NFR の参照** を付与（例: 「実現する FR: FR-01, NFR-01a」）
-- [ ] **ペルソナ × ストーリーのマッピング表** を `stories.md` の冒頭または末尾に配置
+- [x] `stories.md` の章構成を Q3 で選択した方針で構築（6 ジャーニー章）
+- [x] 各ストーリーに **Story ID（US-XX 形式）** を採番（US-01〜US-13）
+- [x] 各ストーリーに **対応する FR / NFR の参照** を付与
+- [x] **ペルソナ × ストーリーのマッピング表** を `stories.md` §7 に配置
 
 ### 2.5 Coverage Verification
-- [ ] 要件文書の全 FR / NFR が、少なくとも1つのストーリーから参照されていることを確認
-- [ ] 逆方向トレーサビリティ（各ストーリーが必ず1つ以上の FR/NFR にひも付く）も確認
-- [ ] 抜け漏れがあれば追補
+- [x] 要件文書の全 FR / NFR が、少なくとも1つのストーリーから参照されていることを確認（§9 で双方向トレーサビリティ表）
+- [x] 逆方向トレーサビリティ（各ストーリーが必ず1つ以上の FR/NFR にひも付く）も確認
+- [x] 抜け漏れがあれば追補 — 抜け漏れなし
 
 ### 2.6 Hackathon Alignment
-- [ ] 書類審査の評価軸 3 軸（ビジネス意図 / Unit分解 / 創造性とテーマ適合性）に対するストーリーの貢献マッピングを `stories.md` 末尾に追記
-- [ ] ペルソナ × 「人をダメにする」三層構造（許し / 罠 / 選ばせない）の交差マトリクスを示す
+- [x] 書類審査の評価軸 3 軸への貢献マッピングを `stories.md` §10 に追記
+- [x] ペルソナ × 「人をダメにする」三層構造（許し / 罠 / 選ばせない）の交差マトリクスを `stories.md` §8 に提示
 
 ### 2.7 Final Review
-- [ ] `personas.md` と `stories.md` を通読し、用語統一・トーン整合性を確認
-- [ ] aidlc-state.md の Stage Progress を更新
+- [x] `personas.md` と `stories.md` を通読し、用語統一・トーン整合性を確認
+- [x] aidlc-state.md の Stage Progress を更新
 
 ---
 

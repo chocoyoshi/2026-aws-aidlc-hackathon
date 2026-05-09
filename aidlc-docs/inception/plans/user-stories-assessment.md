@@ -2,7 +2,7 @@
 
 ## Request Analysis
 - **Original Request**: AWS Summit Japan 2026 AI-DLC ハッカソンへの参加。「人をダメにするサービス」テーマで、外食ベースの食事意思決定を AI に任せる「ユルメシ」を開発
-- **User Impact**: Direct（エンドユーザーが直接利用するモバイル / Web アプリ）
+- **User Impact**: Direct（エンドユーザーが直接利用する iOS アプリ。Web は将来拡張）
 - **Complexity Level**: Medium-Complex（複数ユーザーペルソナ × 複数モード × 罠ロジック × 外部API統合 × Safety要件）
 - **Stakeholders**:
   - エンドユーザー（Persona A / Persona B）
