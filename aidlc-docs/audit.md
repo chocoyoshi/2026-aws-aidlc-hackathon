@@ -377,7 +377,7 @@ This file is an immutable, append-only audit trail of user inputs, AI responses,
   - 第6章 週末振り返り: US-13
 - 各ストーリーに Given-When-Then 形式の Acceptance Criteria を付与、Safety 要件（US-07 アレルギー除外）には失敗ケース AC-4 を明示
 - 数値要件（NFR-01a 1秒、NFR-01b 8秒、NFR-02 5秒）を該当ストーリーの AC に組み込み
-- §7 ペルソナ × ストーリーマトリクス、§8 三層構造（許し/罠/選ばせない）×ストーリーマトリクス、§9 FR/NFR 双方向トレーサビリティ、§10 ハッカソン評価軸貢献マッピングを追加
+- §7 ペルソナ × ストーリーマトリクス、§8 三層構造（許し/罠/選ばないでよい）×ストーリーマトリクス、§9 FR/NFR 双方向トレーサビリティ、§10 ハッカソン評価軸貢献マッピングを追加
 - story-generation-plan.md のチェックリスト（2.1〜2.7）すべて [x] 完了
 - aidlc-state.md を更新: User Stories = Awaiting Approval
 **Context**: User Stories Part 2 Generation 完了、承認待ち

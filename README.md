@@ -20,7 +20,7 @@ AWS Summit Japan 2026 AI-DLC ハッカソン エントリー。テーマ「**人
 |---|---|---|
 | 🥇 **主軸: 許し** | 罪悪感の解放 | 「自炊しなくていい」「外食でも栄養とれる」「真面目にやらなくていい」 |
 | 🥈 **戦術: 罠** | 堕落への積極的誘導 | 連続ヘルシー検知後の誘惑投下、飲み会後のシメ提案、深夜スタバ提案 |
-| 🥉 **UX: 選ばせない** | 意思決定の完全放棄 | 開いた瞬間に答えがある、選択肢を見せない、考える隙を奪う |
+| 🥉 **UX: 選ばないでよい** | 意思決定の完全放棄 | 開いた瞬間に答えがある、選択肢を見せない、考える隙を奪う |
 
 詳細: [aidlc-docs/inception/requirements/requirements.md § 2](./aidlc-docs/inception/requirements/requirements.md)
 
@@ -125,7 +125,7 @@ flowchart LR
 |---|---|---|
 | **ビジネス意図の明確さ** | requirements.md § 2 Vision / personas.md / stories.md § 10 | 「許し」を主軸にした三層構造、2 ペルソナの具体化、B2C フリーミアム + 店舗送客のマネタイズハイブリッド |
 | **Unit分解の適切さ** | application-design.md / unit-of-work.md / unit-of-work-story-map.md | 6 コンポーネント → 5 Unit → 13 ストーリー × 全 19 FR の双方向トレーサビリティ |
-| **創造性とテーマ適合性** | requirements.md § 2.1 / stories.md § 8 三層構造マトリクス | 「自炊しなくていい」許し、罠の透明性、選ばせない UX、PBT で守るアレルギー Safety、Bedrock Agents 中心の独自アーキテクチャ |
+| **創造性とテーマ適合性** | requirements.md § 2.1 / stories.md § 8 三層構造マトリクス | 「自炊しなくていい」許し、罠の透明性、選ばないでよい UX、PBT で守るアレルギー Safety、Bedrock Agents 中心の独自アーキテクチャ |
 
 ---
 

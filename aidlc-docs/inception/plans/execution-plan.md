@@ -230,7 +230,7 @@ CONSTRUCTION フェーズ（Per-Unit Loop）+ Build and Test。MVP 実装期間�
 |---|---|
 | ビジネス意図の明確さ | requirements.md §2 Vision、§8 Success Criteria、§10 評価軸マッピング / personas.md ペルソナ詳細 / stories.md §10 評価軸貢献 |
 | Unit分解の適切さ | execution-plan.md §4（このドキュメント）/ Units Generation 成果物 / Application Design 成果物 |
-| 創造性とテーマ適合性 | requirements.md §2.1 三層構造 / stories.md §8 三層構造 × ストーリー マトリクス / 「許し」「罠」「選ばせない」のフレーミング |
+| 創造性とテーマ適合性 | requirements.md §2.1 三層構造 / stories.md §8 三層構造 × ストーリー マトリクス / 「許し」「罠」「選ばないでよい」のフレーミング |
 
 ### 8.2 予選会 MVP の判定条件
 

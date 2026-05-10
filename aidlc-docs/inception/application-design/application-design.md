@@ -205,7 +205,7 @@ sequenceDiagram
 
 | 評価軸 | 貢献するコンポーネント / サービス | 強み |
 |---|---|---|
-| **ビジネス意図の明確さ** | C3 提案エージェント / S1 ProposalService / S4 TrapService | 「許し」「罠」「選ばせない」の三層構造が、Bedrock Agent + 罠ツール + 透明性データ という具体的な設計実体に落ちている |
+| **ビジネス意図の明確さ** | C3 提案エージェント / S1 ProposalService / S4 TrapService | 「許し」「罠」「選ばないでよい」の三層構造が、Bedrock Agent + 罠ツール + 透明性データ という具体的な設計実体に落ちている |
 | **Unit分解の適切さ** | 6 コンポーネント × 7 サービス | 粗め粒度で書類が読みやすく、後続 Units Generation での分解（U1〜U7 候補）が自然 |
 | **創造性とテーマ適合性** | C4 事前計算 + S5 NutritionService + S4 TrapService | 「事前計算 + 段階的エンハンスメント」という UX 設計、PBT 適用の Safety 設計、罠の透明性が他チームと被りにくいオリジナリティ |
 
